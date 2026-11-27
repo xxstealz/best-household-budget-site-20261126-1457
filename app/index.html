@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — a household budget that adds up</title>
+<meta name="description" content="Home Ledger tracks one household's money: income, spending, budgets per category and savings tips — all offline, from its own files.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232e6f57'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white'%3E%E2%96%A4%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site">
+  <div class="topbar">
+    <a class="brand" href="#/"><span class="mark">▤</span><span>Home Ledger<small>Household budget · Nov 2026</small></span></a>
+    <nav class="main" aria-label="Sections">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/insights" data-route="insights">Insights</a>
+    </nav>
+    <button class="theme-btn" id="theme-btn" type="button" aria-label="Toggle dark mode">◐ Theme</button>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site wrap">
+  <p>Home Ledger is a demo household budget. Figures are a realistic example for the Alvarez household, November 2026 — edit anything, it is your copy. Data you add stays in your browser (localStorage); nothing leaves this device and nothing is fetched from the network.</p>
+  <p class="small">Built as an entry for the make.fun best household budget site bounty. <a href="#/insights">How the numbers are worked out →</a></p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
